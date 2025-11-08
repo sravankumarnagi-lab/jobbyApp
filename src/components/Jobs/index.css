@@ -1,0 +1,115 @@
+/* Jobs route: sidebar filters + job list layout */
+.jobs-container,
+.jobs-page {
+  width: 100%;
+  background: var(--bg);
+  padding: 18px 12px;
+  min-height: calc(100vh - 0px);
+}
+
+/* Layout: stack on small screens */
+.jobs-page {
+  display: block;
+}
+
+/* Filters block */
+.filters-section {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 14px;
+  margin-bottom: 16px;
+}
+
+.filter-employment h4,
+.filter-salary h4 {
+  margin: 6px 0 8px;
+  font-size: 0.95rem;
+  color: var(--dark);
+}
+
+.filter-employment ul,
+.filter-salary ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.filter-employment li,
+.filter-salary li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 0;
+  color: var(--muted);
+}
+
+/* Search bar */
+.search-bar {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+.search-bar input[type='search'] {
+  flex: 1;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: #fff;
+}
+
+/* job list */
+.jobs-section {
+  margin-top: 12px;
+}
+.jobs-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.job-item {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--card-bg);
+  padding: 12px;
+}
+.job-link {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  text-decoration: none;
+  color: inherit;
+}
+.company-logo {
+  width: 56px;
+  height: 56px;
+  object-fit: contain;
+  border-radius: 8px;
+}
+
+/* bigger screens: two-column layout */
+@media (min-width: 768px) {
+  .jobs-page {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+    padding: 28px 12px;
+  }
+  .filters-section {
+    width: 280px;
+    flex: 0 0 280px;
+    position: sticky;
+    top: 22px;
+    height: fit-content;
+  }
+  .jobs-section {
+    flex: 1;
+  }
+  .jobs-list {
+    gap: 18px;
+  }
+}

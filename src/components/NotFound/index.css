@@ -1,0 +1,25 @@
+.not-found-container {
+  min-height: calc(100vh - 0px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  padding: 32px 12px;
+  text-align: center;
+  color: var(--dark);
+}
+
+.not-found-container img {
+  width: 220px;
+  height: auto;
+}
+
+.not-found-container h1 {
+  font-size: 1.6rem;
+  margin: 0;
+}
+
+.not-found-container p {
+  color: var(--muted);
+}

@@ -1,0 +1,112 @@
+/* Job details page */
+.job-item-container,
+.job-details-page {
+  padding: 18px 12px;
+  min-height: calc(100vh - 0px);
+  background: var(--bg);
+}
+
+/* stacked layout */
+.job-details-main {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+
+/* company header */
+.job-company {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+.job-company img {
+  width: 70px;
+  height: 70px;
+  object-fit: contain;
+  border-radius: 8px;
+}
+
+.job-meta {
+  display: flex;
+  gap: 12px;
+  color: var(--muted);
+  margin-top: 8px;
+}
+
+.job-description {
+  margin-top: 12px;
+  line-height: 1.5;
+}
+
+/* skills */
+.skills-list {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 8px;
+  padding: 0;
+  list-style: none;
+}
+.skill-item {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  background: var(--surface);
+  padding: 8px;
+  border-radius: 8px;
+}
+.skill-item img {
+  width: 36px;
+  height: 36px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+/* life at company */
+.life-at-company {
+  margin-top: 12px;
+  display: block;
+}
+.life-at-company img {
+  margin-top: 8px;
+  border-radius: 8px;
+  max-width: 420px;
+}
+
+/* similar jobs list */
+.similar-jobs ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.similar-job-item {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  border-radius: 8px;
+  padding: 10px;
+  background: #fff;
+  border: 1px solid var(--border);
+}
+
+@media (min-width: 768px) {
+  .job-details-page {
+    display: grid;
+    grid-template-columns: 1fr 320px;
+    gap: 20px;
+    padding: 28px 12px;
+  }
+  .job-details-main {
+    margin: 0;
+  }
+  .similar-jobs {
+    position: sticky;
+    top: 22px;
+    align-self: start;
+  }
+}
